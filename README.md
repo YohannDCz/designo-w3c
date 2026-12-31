@@ -30,6 +30,38 @@ Users should be able to:
 - [Solution URL](https://github.com/YohannDCz/7PagesWebsite)
 - [Live Site URL](https://yohanndcz.github.io/Designo/)
 
+## Design
+
+Captured on [designo-w3c.vercel.app](https://designo-w3c.vercel.app): home, web design and contact.
+
+<p align="center">
+  <img src="docs/screenshots/responsive.jpg" alt="Designo on desktop, tablet and phone" width="100%">
+</p>
+
+### Desktop
+
+<p align="center">
+  <img src="docs/screenshots/desktop-1.jpg" alt="Designo, desktop: Home" width="32%">
+  <img src="docs/screenshots/desktop-2.jpg" alt="Designo, desktop: Web design" width="32%">
+  <img src="docs/screenshots/desktop-3.jpg" alt="Designo, desktop: Contact" width="32%">
+</p>
+
+### Tablet
+
+<p align="center">
+  <img src="docs/screenshots/tablet-1.jpg" alt="Designo, tablet: Home" width="24%">
+  <img src="docs/screenshots/tablet-2.jpg" alt="Designo, tablet: Web design" width="24%">
+  <img src="docs/screenshots/tablet-3.jpg" alt="Designo, tablet: Contact" width="24%">
+</p>
+
+### Mobile
+
+<p align="center">
+  <img src="docs/screenshots/mobile-1.jpg" alt="Designo, mobile: Home" width="19%">
+  <img src="docs/screenshots/mobile-2.jpg" alt="Designo, mobile: Web design" width="19%">
+  <img src="docs/screenshots/mobile-3.jpg" alt="Designo, mobile: Contact" width="19%">
+</p>
+
 ## My process
 
 ### Built with
